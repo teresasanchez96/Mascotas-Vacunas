@@ -174,9 +174,11 @@ La API REST está desplegada en Railway y conectada a una base de datos MariaDB 
 
 Para conservar las fotografías de las mascotas y las etiquetas de vacunación, se ha configurado un volumen persistente en el servicio del backend, montado en la ruta `/app/uploads`. De esta forma, los archivos almacenados no se pierden al realizar nuevos despliegues.
 
-**URL de la API desplegada:**
+**URL base de la API desplegada en Railway:**
 
 https://mascotas-vacunas-despliegue-production-final.up.railway.app
+
+La API se comunica con la aplicación Android mediante peticiones HTTP. Los endpoints protegidos requieren autenticación mediante JWT, por lo que acceder directamente a la URL desde un navegador no muestra una página web, sino una respuesta indicando que se necesita autenticación.
 
 ## 👤 Autor
 
